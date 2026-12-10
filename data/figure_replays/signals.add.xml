@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <tlLogic id="J" type="static" programID="protected" offset="0">
+    <phase duration="12" state="GGGrrrrrrrrrr" />
+    <phase duration="3" state="yyyrrrrrrrrrr" />
+    <phase duration="1" state="rrrrrrrrrrrrr" />
+    <phase duration="12" state="rrrrrrrrrrGGG" />
+    <phase duration="3" state="rrrrrrrrrryyy" />
+    <phase duration="1" state="rrrrrrrrrrrrr" />
+    <phase duration="12" state="rrrrrrGGGGrrr" />
+    <phase duration="3" state="rrrrrryyyyrrr" />
+    <phase duration="1" state="rrrrrrrrrrrrr" />
+    <phase duration="12" state="rrrGGGrrrrrrr" />
+    <phase duration="3" state="rrryyyrrrrrrr" />
+    <phase duration="1" state="rrrrrrrrrrrrr" />
+  </tlLogic>
+</additional>

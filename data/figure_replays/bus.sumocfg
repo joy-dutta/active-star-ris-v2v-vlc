@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <input>
+    <net-file value="corner.net.xml" />
+    <route-files value="bus.rou.xml" />
+    <additional-files value="signals.add.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="35" />
+    <step-length value="0.1" />
+  </time>
+  <random_number>
+    <seed value="516" />
+  </random_number>
+  <processing>
+    <time-to-teleport value="-1" />
+    <collision.action value="warn" />
+  </processing>
+  <report>
+    <no-step-log value="true" />
+    <duration-log.disable value="true" />
+  </report>
+  <output>
+    <fcd-output value="bus.fcd.xml" />
+    <precision value="5" />
+    <save-state.times value="6.4" />
+    <save-state.files value="bus.state.xml" />
+  </output>
+</configuration>
