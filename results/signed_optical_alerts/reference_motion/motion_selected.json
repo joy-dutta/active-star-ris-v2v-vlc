@@ -1,0 +1,29 @@
+{
+  "conventional": {
+    "expected_header_ideal": 0.6664433087050438,
+    "margin": -1.25,
+    "mean_panel_cost": 0.14750842815002105,
+    "method": "conventional",
+    "packets": 407,
+    "seeds": 16,
+    "tau": 0.75
+  },
+  "physical": {
+    "expected_header_ideal": 0.6790985753208064,
+    "margin": -0.9,
+    "mean_panel_cost": 0.14541126738305943,
+    "method": "physical",
+    "packets": 407,
+    "seeds": 16,
+    "tau": null
+  },
+  "physical_no_pilot": {
+    "expected_header_ideal": 0.6645511451288589,
+    "margin": -0.95,
+    "mean_panel_cost": 0.14663203223767382,
+    "method": "physical_no_pilot",
+    "packets": 407,
+    "seeds": 16,
+    "tau": null
+  }
+}

@@ -1,0 +1,4 @@
+suite,split,exposure,load,drives,pilot_opportunities,radio_reports_sent,radio_reports_verified,radio_reports_delay_sum_s,radio_reports_miss_next_tick,pilot_unobserved,radio_reports_lost,radio_loss_collision
+motion,train,outdoor,reference,96,2880,1280,1174,2.3433360943623596,0,1600,106,106
+motion,validation,outdoor,reference,48,1440,671,605,1.2105132011840256,0,769,66,66
+motion,test,outdoor,reference,96,2880,1350,1262,2.523754104503574,0,1530,88,88
