@@ -1,0 +1,10 @@
+case,sender,drives,both_nlos_ticks,both_nlos_drives,both_nlos_joint_pass_ticks,both_nlos_joint_pass_drives,one_or_two_nlos_joint_pass_ticks,one_or_two_nlos_joint_pass_drives
+bus,A,32,0,0,0,0,217,26
+bus,B,32,0,0,0,0,0,0
+bus,C,32,704,32,24,10,48,15
+straight,A,32,0,0,0,0,656,32
+straight,B,32,0,0,0,0,0,0
+straight,C,32,719,32,239,32,343,32
+turning,A,32,0,0,0,0,538,32
+turning,B,32,0,0,0,0,0,0
+turning,C,32,704,32,234,32,287,32
