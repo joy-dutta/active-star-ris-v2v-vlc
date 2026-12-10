@@ -1,0 +1,16 @@
+case,mount,nlos,supported,passes,runs_with_pass,median_longest_span_s
+straight,reference,719,274,239,32,0.6
+straight,height_0p55,719,274,0,0,0.0
+straight,height_0p75,719,274,0,0,0.0
+straight,yaw_minus_3deg,719,200,174,32,0.4
+straight,yaw_plus_3deg,719,123,41,12,0.0
+turning,reference,704,266,234,32,0.6
+turning,height_0p55,704,266,0,0,0.0
+turning,height_0p75,704,266,0,0,0.0
+turning,yaw_minus_3deg,704,201,171,32,0.4
+turning,yaw_plus_3deg,704,122,44,13,0.0
+bus,reference,704,43,24,10,0.0
+bus,height_0p55,704,43,0,0,0.0
+bus,height_0p75,704,43,0,0,0.0
+bus,yaw_minus_3deg,704,44,27,9,0.0
+bus,yaw_plus_3deg,704,1,0,0,0.0

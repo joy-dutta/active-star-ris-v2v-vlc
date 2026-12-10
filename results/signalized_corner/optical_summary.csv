@@ -1,0 +1,13 @@
+case,tiles,mode,episodes,episodes_joint_pass,nlos,common,passes,passes_common,median_longest_span_s,max_longest_span_s
+straight,1024,active,32,0,719,265,0,0,0.0,0.0
+straight,1024,passive,32,0,719,265,0,0,0.0,0.0
+straight,4096,active,32,32,719,265,239,239,0.6,0.8
+straight,4096,passive,32,0,719,265,0,0,0.0,0.0
+turning,1024,active,32,0,704,259,0,0,0.0,0.0
+turning,1024,passive,32,0,704,259,0,0,0.0,0.0
+turning,4096,active,32,32,704,259,234,234,0.6,0.9
+turning,4096,passive,32,0,704,259,0,0,0.0,0.0
+bus,1024,active,32,0,704,37,0,0,0.0,0.0
+bus,1024,passive,32,0,704,37,0,0,0.0,0.0
+bus,4096,active,32,10,704,37,24,24,0.0,0.4
+bus,4096,passive,32,0,704,37,0,0,0.0,0.0

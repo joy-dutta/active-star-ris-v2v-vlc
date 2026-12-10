@@ -1,0 +1,107 @@
+{
+  "traffic": {
+    "episodes": {
+      "train": 96,
+      "validation": 48,
+      "test": 96
+    },
+    "seeds": {
+      "train": 32,
+      "validation": 16,
+      "test": 32
+    },
+    "trajectories_completed_expected_routes": 240,
+    "sumo_warning_logs": 0
+  },
+  "optical": {
+    "scored_time_steps_all_poses": 7200,
+    "paired_bus_matched_steps": 2400,
+    "B_occluded_while_A_still_feasible_steps": 195,
+    "runs_with_joint_recovery": 10,
+    "ranges_on_passing_poses_min_median_max": {
+      "straight": {
+        "C_to_panel_m": [
+          14.38319518927905,
+          15.89614027394386,
+          18.05225329129026
+        ],
+        "panel_to_A_m": [
+          9.966100483142844,
+          11.89347704397667,
+          14.370057275933176
+        ],
+        "panel_to_B_m": [
+          6.368608661992037,
+          7.105962954652945,
+          7.7519921106513
+        ],
+        "required_modulated_w_sr_per_headlamp": [
+          0.1972822481575904,
+          0.20810353473695922,
+          0.27215028846331657
+        ]
+      },
+      "turning": {
+        "C_to_panel_m": [
+          14.38319518927905,
+          15.966860224808077,
+          18.07549072088777
+        ],
+        "panel_to_A_m": [
+          9.966100483142844,
+          11.93837212531152,
+          14.639117681749129
+        ],
+        "panel_to_B_m": [
+          6.77548742297556,
+          7.349014056088727,
+          7.895449009378757
+        ],
+        "required_modulated_w_sr_per_headlamp": [
+          0.23328186115333524,
+          0.23779536010444086,
+          0.2708987796238378
+        ]
+      },
+      "bus": {
+        "C_to_panel_m": [
+          14.38319518927905,
+          15.341481057683193,
+          16.749795456783943
+        ],
+        "panel_to_A_m": [
+          10.101019869305278,
+          11.337693807466628,
+          12.718591345463539
+        ],
+        "panel_to_B_m": [
+          6.77548742297556,
+          7.0262271875189874,
+          7.487895969496371
+        ],
+        "required_modulated_w_sr_per_headlamp": [
+          0.23328186115333524,
+          0.24252250327007133,
+          0.26065088023299665
+        ]
+      }
+    },
+    "exact_allocation": {
+      "steps": 497,
+      "exact_mean_cost": 1.0227159834004025,
+      "fixed_mean_cost": 1.0468633087588028,
+      "cheaper_steps": 496,
+      "mean_cost_relative_reduction": 0.023066359434289696
+    }
+  },
+  "normalized_packets": {
+    "identical_packet_releases_per_comparator": 848,
+    "evaluated_policy_settings": 11,
+    "pilot_opportunities_per_comparator": 1440
+  },
+  "cost_matched_packets": {
+    "identical_packet_releases_per_comparator": 848,
+    "evaluated_policy_settings": 12,
+    "pilot_opportunities_per_comparator": 1440
+  }
+}
