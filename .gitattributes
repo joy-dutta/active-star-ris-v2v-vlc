@@ -1,0 +1,5 @@
+* text=auto
+data/** -text
+results/** -text
+figures/** -text
+sumo_poc/reference_data/** -text
