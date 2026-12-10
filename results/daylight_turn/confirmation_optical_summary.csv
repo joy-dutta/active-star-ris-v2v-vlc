@@ -1,0 +1,17 @@
+exposure,tiles,mode,runs,joint_pass_runs,nlos_ticks,supported_ticks,joint_pass_ticks,median_span_s,max_B_receiver_variance_ratio
+direct_sun,1024,active,64,0,1363,525,0,0.0,4.2363140430674635
+direct_sun,1024,passive,64,0,1363,525,0,0.0,4.2363140430674635
+direct_sun,4096,active,64,38,1363,545,238,0.25,4.2363140430674635
+direct_sun,4096,passive,64,0,1363,545,0,0.0,4.2363140430674635
+diffuse_only,1024,active,64,0,1363,525,0,0.0,1.0
+diffuse_only,1024,passive,64,0,1363,525,0,0.0,1.0
+diffuse_only,4096,active,64,64,1363,545,483,0.7,1.0
+diffuse_only,4096,passive,64,0,1363,545,0,0.0,1.0
+weaker_sun,1024,active,64,0,1363,525,0,0.0,2.6181570215337318
+weaker_sun,1024,passive,64,0,1363,525,0,0.0,2.6181570215337318
+weaker_sun,4096,active,64,42,1363,545,289,0.55,2.6181570215337318
+weaker_sun,4096,passive,64,0,1363,545,0,0.0,2.6181570215337318
+stronger_sun,1024,active,64,0,1363,525,0,0.0,5.854471064601196
+stronger_sun,1024,passive,64,0,1363,525,0,0.0,5.854471064601196
+stronger_sun,4096,active,64,37,1363,545,227,0.2,5.854471064601196
+stronger_sun,4096,passive,64,0,1363,545,0,0.0,5.854471064601196
