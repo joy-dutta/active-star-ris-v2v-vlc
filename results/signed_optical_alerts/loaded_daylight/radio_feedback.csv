@@ -1,0 +1,7 @@
+suite,split,exposure,load,drives,pilot_opportunities,radio_reports_sent,radio_reports_lost,radio_loss_collision,radio_reports_verified,radio_reports_delay_sum_s,radio_reports_miss_next_tick,pilot_unobserved
+primary,train,direct_sun,reference,48,1440,758,66,66,692,1.3947626616485858,0,682
+primary,test,direct_sun,loaded,64,1920,1014,110,110,904,1.8967433279072106,0,906
+primary,test,diffuse_only,loaded,64,1920,1014,110,110,904,1.8967433279072106,0,906
+primary,test,weaker_sun,loaded,64,1920,1014,110,110,904,1.8967433279072106,0,906
+primary,test,stronger_sun,loaded,64,1920,1014,110,110,904,1.8967433279072106,0,906
+confirmation,test,direct_sun,loaded,64,1920,1016,118,118,898,1.8699580153493454,0,904
