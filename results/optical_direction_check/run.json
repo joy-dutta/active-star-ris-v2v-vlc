@@ -1,0 +1,49 @@
+{
+  "drives": 96,
+  "seed_range": [
+    7301,
+    7332
+  ],
+  "per_pose_rows": 43200,
+  "site": {
+    "panel_xyz": [
+      0.0,
+      0.0,
+      0.45
+    ],
+    "normal_xy": [
+      0.8910065241883678,
+      -0.4539904997395468
+    ],
+    "buildings": [
+      {
+        "xmin": -24.0,
+        "ymin": 0.72,
+        "xmax": -1.1,
+        "ymax": 20.0,
+        "height": 8.0
+      }
+    ]
+  },
+  "panel_tiles": 4096,
+  "launch_w_sr_per_lamp": 0.27517427567167224,
+  "gain": 10,
+  "beam": {
+    "half_power_deg": 3.0,
+    "aim_error_deg": 2.0,
+    "steering_limit_deg": 75.0,
+    "extinction_per_m": 0.0
+  },
+  "bandwidth_mhz": 5.0,
+  "target_mbps": 2.0,
+  "guard_db": 6.0,
+  "tile_noise_w_rms": 1e-07,
+  "headlamp_percentiles": [
+    25,
+    50,
+    75
+  ],
+  "release_checksums_sha256": "d882f251fa02336265a5ec081cfb3c24decc12cb7e873133f92ac6c6bcae850b",
+  "traffic_index_sha256": "b9b5fec82f02eada9ecfdb579f2449c1f59f56ef9b14ff7a91e1c0ab2c3bb0c3",
+  "forward_control": "Matches published C-to-A/B drive, tick and feasibility counts"
+}

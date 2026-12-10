@@ -1,0 +1,174 @@
+{
+  "original": {
+    "optics": {
+      "direct_sun": {
+        "passing_runs": 39,
+        "passing_ticks": 261,
+        "common_support_passes": 261,
+        "hop_ranges_m": {
+          "C_to_panel_m": [
+            14.22983867414174,
+            18.026503033103786
+          ],
+          "panel_to_A_m": [
+            10.079052420783414,
+            14.478280025697112
+          ],
+          "panel_to_B_m": [
+            6.783880111595428,
+            7.8982419706223235
+          ]
+        }
+      },
+      "diffuse_only": {
+        "passing_runs": 64,
+        "passing_ticks": 474,
+        "common_support_passes": 474,
+        "hop_ranges_m": {
+          "C_to_panel_m": [
+            14.22983867414174,
+            18.026503033103786
+          ],
+          "panel_to_A_m": [
+            10.02514068529714,
+            14.478280025697112
+          ],
+          "panel_to_B_m": [
+            6.783880111595428,
+            7.8982419706223235
+          ]
+        }
+      },
+      "weaker_sun": {
+        "passing_runs": 46,
+        "passing_ticks": 310,
+        "common_support_passes": 310,
+        "hop_ranges_m": {
+          "C_to_panel_m": [
+            14.22983867414174,
+            18.026503033103786
+          ],
+          "panel_to_A_m": [
+            10.025766466540102,
+            14.478280025697112
+          ],
+          "panel_to_B_m": [
+            6.783880111595428,
+            7.8982419706223235
+          ]
+        }
+      },
+      "stronger_sun": {
+        "passing_runs": 39,
+        "passing_ticks": 248,
+        "common_support_passes": 248,
+        "hop_ranges_m": {
+          "C_to_panel_m": [
+            14.294538467666593,
+            18.026503033103786
+          ],
+          "panel_to_A_m": [
+            10.079052420783414,
+            14.478280025697112
+          ],
+          "panel_to_B_m": [
+            6.783880111595428,
+            7.8982419706223235
+          ]
+        }
+      }
+    },
+    "controller": {
+      "heldout_seeds": 64,
+      "primary_packets": 547,
+      "summary_recomputed": 80,
+      "pilot_opportunities_per_policy": 960
+    }
+  },
+  "confirmation": {
+    "optics": {
+      "direct_sun": {
+        "passing_runs": 38,
+        "passing_ticks": 238,
+        "common_support_passes": 238,
+        "hop_ranges_m": {
+          "C_to_panel_m": [
+            14.641733853953227,
+            18.066781189796927
+          ],
+          "panel_to_A_m": [
+            9.967195302435886,
+            14.300892664781454
+          ],
+          "panel_to_B_m": [
+            6.783000558108483,
+            7.88707776072355
+          ]
+        }
+      },
+      "diffuse_only": {
+        "passing_runs": 64,
+        "passing_ticks": 483,
+        "common_support_passes": 483,
+        "hop_ranges_m": {
+          "C_to_panel_m": [
+            14.641733853953227,
+            18.066781189796927
+          ],
+          "panel_to_A_m": [
+            9.961115216083991,
+            14.420065690977278
+          ],
+          "panel_to_B_m": [
+            6.783000558108483,
+            7.896314977538573
+          ]
+        }
+      },
+      "weaker_sun": {
+        "passing_runs": 42,
+        "passing_ticks": 289,
+        "common_support_passes": 289,
+        "hop_ranges_m": {
+          "C_to_panel_m": [
+            14.641733853953227,
+            18.066781189796927
+          ],
+          "panel_to_A_m": [
+            9.967195302435886,
+            14.300892664781454
+          ],
+          "panel_to_B_m": [
+            6.783000558108483,
+            7.88707776072355
+          ]
+        }
+      },
+      "stronger_sun": {
+        "passing_runs": 37,
+        "passing_ticks": 227,
+        "common_support_passes": 227,
+        "hop_ranges_m": {
+          "C_to_panel_m": [
+            14.641733853953227,
+            18.066781189796927
+          ],
+          "panel_to_A_m": [
+            9.967195302435886,
+            14.300892664781454
+          ],
+          "panel_to_B_m": [
+            6.783000558108483,
+            7.88707776072355
+          ]
+        }
+      }
+    },
+    "controller": {
+      "heldout_seeds": 64,
+      "primary_packets": 537,
+      "summary_recomputed": 4,
+      "pilot_opportunities_per_policy": 960
+    }
+  }
+}

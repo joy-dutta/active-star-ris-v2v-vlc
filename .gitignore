@@ -1,0 +1,6 @@
+.venv/
+runs/
+__pycache__/
+*.py[cod]
+data/figure_replays/*.fcd.xml
+data/figure_replays/*.state.xml

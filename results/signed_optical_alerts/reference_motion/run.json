@@ -1,0 +1,48 @@
+{
+  "chip_scale_db": 0.0,
+  "command_cost_cap": 0.75,
+  "command_delay_s": 0.30000000000000004,
+  "elapsed_seconds": 49.65875800000504,
+  "fit_load": "reference",
+  "fixed_validation_selection_source": null,
+  "load": "reference",
+  "max_age_s": 1.0,
+  "max_gain": 10,
+  "max_normalized_tiles": 64,
+  "message_deadline_s": 0.15,
+  "optical_chip_rate": 200000,
+  "probe_airtime_s": 0.001,
+  "probe_period_s": 0.5,
+  "released_commit": "7efdcfa299fb76b396f0c9c96ab6163d4d21eaa8",
+  "scoped_radio": "Local packet-level IEEE 802.11p profile model; see radio documentation",
+  "sign_s": 0.000208,
+  "tick_s": 0.1,
+  "validation_mean_cost_limit": {
+    "motion": 0.14758414981036663,
+    "primary": 0.22
+  },
+  "verify_s": 0.000306,
+  "wire": {
+    "alert_optical_airtime_s": [
+      0.04342
+    ],
+    "data_application_bytes": 256,
+    "frame_chips": [
+      8684
+    ],
+    "sign_p95_s": 0.000208,
+    "signed_alert_bytes": [
+      471
+    ],
+    "signed_pilot_bytes": [
+      151
+    ],
+    "tests": [
+      "wrong sender rejected",
+      "tampered signature rejected",
+      "expired pilot rejected"
+    ],
+    "timing_samples": 160,
+    "verify_p95_s": 0.000306
+  }
+}

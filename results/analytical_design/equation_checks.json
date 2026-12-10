@@ -1,0 +1,9 @@
+{
+  "eq9_10_tx_to_tile_cases": 100,
+  "eq9_10_tile_to_rx_cases": 100,
+  "eq20_eq21_uniform_limit_cases": 100,
+  "eq39_exhaustive_integer_action_cases": 120,
+  "eq39_exhaustive_feasible_cases": 66,
+  "eq30_reference_count_matches": 504,
+  "scope": "Numerical consistency with the supplied equations under their modeling assumptions."
+}

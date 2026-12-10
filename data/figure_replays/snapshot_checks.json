@@ -1,0 +1,210 @@
+{
+  "site": {
+    "panel_xyz": [
+      0.0,
+      0.0,
+      0.45
+    ],
+    "normal_xy": [
+      0.8910065241883678,
+      -0.4539904997395468
+    ],
+    "buildings": [
+      {
+        "xmin": -24.0,
+        "ymin": 0.72,
+        "xmax": -1.1,
+        "ymax": 20.0,
+        "height": 8.0
+      }
+    ]
+  },
+  "assumptions": {
+    "tile_count": 4096,
+    "speed_m_s": 2.5,
+    "bandwidth_mhz": 5.0,
+    "target_mbps_per_receiver": 2.0,
+    "snr_margin_db": 6.0,
+    "gain": 10,
+    "tile_noise_w_rms": 1e-07,
+    "reconstructed_headlamp_launch_w_sr": 0.27517427567167224,
+    "headlamp_height_m": 0.65,
+    "receiver_height_m": 0.75,
+    "output_beam": {
+      "half_power_deg": 3.0,
+      "aim_error_deg": 2.0,
+      "steering_limit_deg": 75.0,
+      "extinction_per_m": 0.0
+    },
+    "headlamp_percentiles": [
+      25,
+      50,
+      75
+    ]
+  },
+  "snapshots": {
+    "straight": {
+      "time_s": 6.4,
+      "poses": {
+        "r": {
+          "vehicle_id": "r",
+          "x": 2.08,
+          "y": 11.25,
+          "heading_deg": 180.0,
+          "length": 4.6,
+          "width": 1.85,
+          "height": 1.55,
+          "speed": 2.5
+        },
+        "t": {
+          "vehicle_id": "t",
+          "x": 5.23,
+          "y": 4.38,
+          "heading_deg": 180.0,
+          "length": 4.6,
+          "width": 1.85,
+          "height": 1.55,
+          "speed": 2.5
+        },
+        "tx": {
+          "vehicle_id": "tx",
+          "x": -14.75,
+          "y": -5.04,
+          "heading_deg": 90.0,
+          "length": 4.6,
+          "width": 1.85,
+          "height": 1.55,
+          "speed": 2.5
+        }
+      },
+      "hops_m": {
+        "c": 15.588588775126503,
+        "a": 11.444601347360248,
+        "b": 6.828418557762844
+      },
+      "required_launch_w_sr_rms_per_headlamp": {
+        "a": 0.13469891913871598,
+        "b": 0.20147234322725208
+      },
+      "signals": {
+        "N": "green",
+        "S": "red",
+        "W": "red",
+        "E": "red"
+      },
+      "both_direct_links_blocked_by_building": true
+    },
+    "turning": {
+      "time_s": 6.4,
+      "poses": {
+        "r": {
+          "vehicle_id": "r",
+          "x": 2.08,
+          "y": 11.25,
+          "heading_deg": 180.0,
+          "length": 4.6,
+          "width": 1.85,
+          "height": 1.55,
+          "speed": 2.5
+        },
+        "t": {
+          "vehicle_id": "t",
+          "x": 5.535,
+          "y": 4.405,
+          "heading_deg": 176.18593,
+          "length": 4.6,
+          "width": 1.85,
+          "height": 1.55,
+          "speed": 2.5
+        },
+        "tx": {
+          "vehicle_id": "tx",
+          "x": -14.75,
+          "y": -5.04,
+          "heading_deg": 90.0,
+          "length": 4.6,
+          "width": 1.85,
+          "height": 1.55,
+          "speed": 2.5
+        }
+      },
+      "hops_m": {
+        "c": 15.588588775126503,
+        "a": 11.444601347360248,
+        "b": 7.080271887434832
+      },
+      "required_launch_w_sr_rms_per_headlamp": {
+        "a": 0.13469891913871598,
+        "b": 0.24067230482896693
+      },
+      "signals": {
+        "N": "green",
+        "S": "red",
+        "W": "red",
+        "E": "red"
+      },
+      "both_direct_links_blocked_by_building": true
+    },
+    "bus": {
+      "time_s": 6.4,
+      "poses": {
+        "bus": {
+          "vehicle_id": "bus",
+          "x": 2.08,
+          "y": -7.9,
+          "heading_deg": 180.0,
+          "length": 10.8,
+          "width": 2.47,
+          "height": 2.86,
+          "speed": 2.5
+        },
+        "r": {
+          "vehicle_id": "r",
+          "x": 2.08,
+          "y": 11.25,
+          "heading_deg": 180.0,
+          "length": 4.6,
+          "width": 1.85,
+          "height": 1.55,
+          "speed": 2.5
+        },
+        "t": {
+          "vehicle_id": "t",
+          "x": 5.535,
+          "y": 4.405,
+          "heading_deg": 176.18593,
+          "length": 4.6,
+          "width": 1.85,
+          "height": 1.55,
+          "speed": 2.5
+        },
+        "tx": {
+          "vehicle_id": "tx",
+          "x": -14.75,
+          "y": -5.04,
+          "heading_deg": 90.0,
+          "length": 4.6,
+          "width": 1.85,
+          "height": 1.55,
+          "speed": 2.5
+        }
+      },
+      "hops_m": {
+        "c": 15.588588775126503,
+        "a": 11.444601347360248,
+        "b": 7.080271887434832
+      },
+      "required_launch_w_sr_rms_per_headlamp": {
+        "a": 0.13469891913871598,
+        "b": null
+      },
+      "signals": {
+        "N": "green",
+        "S": "red",
+        "W": "red",
+        "E": "red"
+      },
+      "both_direct_links_blocked_by_building": true
+    }
+  }
+}

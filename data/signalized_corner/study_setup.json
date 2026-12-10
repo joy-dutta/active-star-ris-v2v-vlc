@@ -1,0 +1,96 @@
+{
+  "motion_seeds": {
+    "train": [
+      7101,
+      7132
+    ],
+    "validation": [
+      7201,
+      7216
+    ],
+    "test": [
+      7301,
+      7332
+    ]
+  },
+  "daylight_seeds": {
+    "train": [
+      8101,
+      8148
+    ],
+    "validation": [
+      8201,
+      8224
+    ],
+    "test": [
+      8301,
+      8364
+    ]
+  },
+  "confirmation_seeds": {
+    "test": [
+      8401,
+      8464
+    ]
+  },
+  "traffic": {
+    "sample_seconds": 0.1,
+    "start_seconds": 4.5,
+    "end_seconds": 12.0,
+    "simulation_end_seconds": 35,
+    "bus_reference_seconds": 6.4,
+    "approach_speed_m_s": [
+      2.25,
+      2.75
+    ],
+    "C_initial_x_m": [
+      -20.3,
+      -18.7
+    ],
+    "A_initial_y_m": [
+      14.75,
+      17.25
+    ],
+    "B_offset_to_lane_end_m": 2.6,
+    "B_jitter_m": [
+      -0.75,
+      0.75
+    ],
+    "bus_speed_m_s": 2.7,
+    "bus_jitter_m": [
+      0.4,
+      3.4
+    ],
+    "A_lane_x_m": 2.08,
+    "B_lane_x_m": 5.23,
+    "C_lane_y_m": -5.05
+  },
+  "sun": {
+    "azimuth_deg": [
+      216.0,
+      250.0
+    ],
+    "elevation_deg": [
+      8.0,
+      22.0
+    ],
+    "added_variance_per_ambient": [
+      1.0,
+      3.0
+    ],
+    "azimuth_error_deg": [
+      -2.0,
+      2.0
+    ],
+    "elevation_error_deg": [
+      -1.0,
+      1.0
+    ],
+    "exposure_scale": {
+      "direct_sun": 1.0,
+      "diffuse_only": 0.0,
+      "weaker_sun": 0.5,
+      "stronger_sun": 1.5
+    }
+  }
+}

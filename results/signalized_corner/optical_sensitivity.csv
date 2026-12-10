@@ -1,0 +1,13 @@
+case,condition,available_w_sr_rms,tile_noise_w_rms,receiver_noise_rms_factor,nlos,passing_ticks,passing_seeds
+straight,nominal,0.27517427567167224,1e-07,1.0,719,239,32
+straight,lamp_20pct_lower,0.22013942053733782,1e-07,1.0,719,197,32
+straight,tile_noise_1uW_RMS,0.27517427567167224,1e-06,1.0,719,0,0
+straight,receiver_noise_RMS_x2,0.27517427567167224,1e-07,2.0,719,0,0
+turning,nominal,0.27517427567167224,1e-07,1.0,704,234,32
+turning,lamp_20pct_lower,0.22013942053733782,1e-07,1.0,704,0,0
+turning,tile_noise_1uW_RMS,0.27517427567167224,1e-06,1.0,704,0,0
+turning,receiver_noise_RMS_x2,0.27517427567167224,1e-07,2.0,704,0,0
+bus,nominal,0.27517427567167224,1e-07,1.0,704,24,10
+bus,lamp_20pct_lower,0.22013942053733782,1e-07,1.0,704,0,0
+bus,tile_noise_1uW_RMS,0.27517427567167224,1e-06,1.0,704,0,0
+bus,receiver_noise_RMS_x2,0.27517427567167224,1e-07,2.0,704,0,0

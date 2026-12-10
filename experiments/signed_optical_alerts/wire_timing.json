@@ -1,0 +1,23 @@
+{
+  "timing_samples": 160,
+  "sign_p95_s": 0.000208,
+  "verify_p95_s": 0.000306,
+  "data_application_bytes": 256,
+  "signed_alert_bytes": [
+    471
+  ],
+  "signed_pilot_bytes": [
+    151
+  ],
+  "frame_chips": [
+    8684
+  ],
+  "alert_optical_airtime_s": [
+    0.04342
+  ],
+  "tests": [
+    "wrong sender rejected",
+    "tampered signature rejected",
+    "expired pilot rejected"
+  ]
+}
