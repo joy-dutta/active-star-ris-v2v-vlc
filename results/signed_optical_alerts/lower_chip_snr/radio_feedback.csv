@@ -1,0 +1,4 @@
+suite,split,exposure,load,drives,pilot_opportunities,radio_reports_sent,radio_reports_lost,radio_loss_collision,radio_reports_verified,radio_reports_delay_sum_s,radio_reports_miss_next_tick,pilot_unobserved
+primary,train,direct_sun,reference,48,1440,758,66,66,692,1.3947626616485858,0,682
+primary,test,direct_sun,reference,64,1920,1014,100,100,914,1.842961694091981,0,906
+confirmation,test,direct_sun,reference,64,1920,1016,104,104,912,1.8372574902055447,0,904
