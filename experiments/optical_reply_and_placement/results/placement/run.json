@@ -1,0 +1,21 @@
+{
+  "drives": 96,
+  "panel_height_m": 0.45,
+  "panel_tiles": 4096,
+  "max_translation_m": 0.5,
+  "translation_grid_step_m": 0.25,
+  "yaw_degrees": [
+    -6,
+    -3,
+    0,
+    3,
+    6
+  ],
+  "layouts_screened": 65,
+  "layouts_with_b_to_c_rate_pass": 0,
+  "other_paths_checked_at": 7,
+  "gain": 10,
+  "guarded_rate_mbps": 2.0,
+  "guard_db": 6.0,
+  "verified_original_mount": true
+}

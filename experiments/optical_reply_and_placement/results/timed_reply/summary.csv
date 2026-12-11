@@ -1,0 +1,4 @@
+peer,case,scored_drives,attempted_starts,warnings,exchanges,drives_with_exchange,median_elapsed_ms
+A,straight,32,1591,794,794,32,301.152
+A,turning,32,1591,794,794,32,301.152
+A,bus,32,1591,668,668,32,301.152

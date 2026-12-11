@@ -1,0 +1,17 @@
+{
+  "archive_sha256": "675d19c0040bf6606f8ef0decb89774a06859f6f740b6ce9bb2f10fa6708c6ab",
+  "total_drives": 96,
+  "tiles": 4096,
+  "gain": 10,
+  "panel_height_m": 0.45,
+  "rate_bps": 2000000,
+  "margin_db": 6.0,
+  "available_launch_w_sr": 0.27517427567167224,
+  "warning_bytes": 256,
+  "reply_bytes": 32,
+  "turnaround_ms": 300.0,
+  "sample_interval_ms": 100.0,
+  "assumed_total_elapsed_ms": 301.152,
+  "model": "Guarded rate and ideal serialization at target rate; no framing, decoding, or signature overhead.",
+  "schedule": "Forward settings ready at release. Independent trial at each reciprocal NLOS start with complete sampled trace. Reply follows warning serialization and panel turnaround. Both enclosing samples must pass in the same mode for each message."
+}
