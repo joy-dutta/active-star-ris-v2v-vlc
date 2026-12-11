@@ -151,15 +151,22 @@ def verify_placement(folder):
                 f"Relative to the original mount, the joint drive count for {layout} does not decline")
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("results", nargs="?", type=Path, default=Path(__file__).resolve().parent / "results")
-    args = parser.parse_args()
-    verify_directions(args.results / "directions" / "paired_reversal.csv")
-    duration_ms = verify_reply(args.results / "timed_reply")
-    verify_placement(args.results / "placement")
+SAVED_RESULTS = Path(__file__).resolve().parent / "results"
+
+
+def verify(results):
+    directions = SAVED_RESULTS.parent / "directions" if results.resolve() == SAVED_RESULTS else results / "directions"
+    verify_directions(directions / "paired_reversal.csv")
+    duration_ms = verify_reply(results / "timed_reply")
+    verify_placement(results / "placement")
     print(f"Verified the 96-drive direction and reply checks, the {duration_ms:.3f} ms modeled exchange, "
           "and the 65-layout placement sweep with seven other-path comparisons.")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("results", nargs="?", type=Path, default=SAVED_RESULTS)
+    verify(parser.parse_args().results)
 
 
 if __name__ == "__main__":

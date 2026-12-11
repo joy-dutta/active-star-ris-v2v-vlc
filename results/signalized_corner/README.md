@@ -14,6 +14,10 @@ We compare 1,024 and 4,096 tiles in active and passive operation at the same mov
 
 The 1,024-tile active panel and both passive panels give zero joint passes in the same comparison. In 195 matched samples, the bus fully blocks B while A’s branch remains viable on its own. Across passing poses, C is 14.4–18.1 m from the panel. A and B are 10.0–14.6 m and 6.4–7.9 m from the panel, respectively. Joint selection of counts and gains cuts the modeled cost by 2.31% compared with fixed maximum gain across 497 feasible poses. The noise, launch, and placement sweeps describe the limits of the simulated window. [Optical counts](optical_summary.csv) · [Bus control](paired_bus.csv) · [Exact allocation](allocation_choices.csv)
 
+## Compare a wider panel
+
+On the same drives, we compared 4,096 and 8,192 tiles at the same mounting height. The wider panel gave both receivers slightly longer windows when both paths were available. It restored no joint pass at the 195 matched moments when the bus blocked the original path to B. [Wider-panel results and replay](wider_panel/README.md)
+
 ## Compare how we estimate the links
 
 On the same three traffic cases, a separate normalized packet replay asks whether a fitted correction helps the same exact allocator. The 32 held-out seed groups provide 848 matched eligible messages per method. The table gives the expected share of messages that both cars receive by the deadline at the settings selected before testing.

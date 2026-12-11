@@ -24,7 +24,7 @@ from sumo_poc.optical_measurements import PERCENTILES
 
 
 TRAFFIC = RELEASE / "data/signalized_corner/replay_inputs.zip"
-DIRECTIONS = RELEASE / "results/optical_direction_check/per_pose.csv"
+DIRECTIONS = Path(__file__).resolve().parent / "directions/per_pose.csv"
 VEHICLE = {"C": "tx", "A": "r", "B": "t"}
 TILES = 4096
 RATE_BPS = int(study.PRIMARY_TARGET * 1_000_000)

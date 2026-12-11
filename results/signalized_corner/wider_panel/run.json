@@ -1,0 +1,31 @@
+{
+  "replay_sha256": "675d19c0040bf6606f8ef0decb89774a06859f6f740b6ce9bb2f10fa6708c6ab",
+  "verified_4096_frames": 7200,
+  "panel_center_m": [
+    0.0,
+    0.0,
+    0.45
+  ],
+  "pitch_m": 0.011,
+  "grid_columns_rows": {
+    "4096": [
+      64,
+      64
+    ],
+    "8192": [
+      128,
+      64
+    ]
+  },
+  "lowest_tile_center_m": 0.10350000000000004,
+  "gain": 10,
+  "target_mbps_per_receiver": 2.0,
+  "margin_db": 6.0,
+  "launch_w_sr_rms": 0.27517427567167224,
+  "tile_noise_w_rms": 1e-07,
+  "window_definition": "Longest contiguous passing span between samples taken every 0.1 s.",
+  "existing_tiles_keep_their_reflection_or_transmission_assignment": true,
+  "matched_turn_bus_frames": 2400,
+  "bus_blocks_baseline_b_when_turn_passes": 195,
+  "wider_passes_on_those_blocked_frames": 0
+}

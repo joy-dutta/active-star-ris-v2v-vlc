@@ -1,6 +1,6 @@
 # Reused frame and signature code
 
-We use the optical frame codec and the SignedData implementation from [DAOWS, commit 72702e9](https://github.com/joy-dutta/DAOWS/tree/72702e98f9719212d022102d12145191ad12d58b), under its [MIT license](LICENSE.DAOWS).
+We use the optical frame codec and the SignedData implementation from [DAOWS, commit 72702e9](https://github.com/joy-dutta/DAOWS/tree/72702e98f9719212d022102d12145191ad12d58b), under its [MIT license](../../../LICENSE).
 
 | File | Role here |
 | --- | --- |

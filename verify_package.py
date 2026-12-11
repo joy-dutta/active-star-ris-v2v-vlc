@@ -179,8 +179,12 @@ def verify(root):
     verify_design(results)
     verify_headlamp(results)
     verify_signalized(root, results)
-    from experiments.optical_direction_check.verify_results import verify as verify_optical_direction
-    from experiments.signed_optical_alerts.verify_trial import verify as verify_signed_alerts
-    verify_optical_direction(results / 'optical_direction_check')
+    from results.optical_replies.directions.verify_results import verify as verify_optical_direction
+    from results.optical_replies.verify_results import verify as verify_optical_replies
+    from results.signalized_corner.wider_panel.verify_results import verify as verify_wider_panel
+    from results.signed_optical_alerts.verify_trial import verify as verify_signed_alerts
+    verify_optical_direction(results / 'optical_replies' / 'directions')
+    verify_optical_replies(results / 'optical_replies' / 'results')
+    verify_wider_panel(results / 'signalized_corner' / 'wider_panel')
     for run in ('reference_motion', 'reference_daylight', 'loaded_daylight', 'lower_chip_snr'):
         verify_signed_alerts(results / 'signed_optical_alerts' / run)

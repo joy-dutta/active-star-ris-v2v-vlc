@@ -9,8 +9,7 @@ Can a headlight message travel around a blind corner? In our simulation, the lar
 | [Analytical design](analytical_design/README.md) | Checks of the sizing rule and exact allocator | How many tiles does each light path need, and how can the two cars share one panel? |
 | [Headlamp checks](headlamp_checks/README.md) | Measured beam angles and model comparisons | How well does the model describe the headlamp beam at different angles? |
 | [Signalized corner](signalized_corner/README.md) | Straight travel, B’s turn and the matched turn with a bus | When can both cars receive the light, and what does the learned correction add in each road scene? |
-| [Optical direction check](optical_direction_check/README.md) | The same poses with each vehicle taking a turn as sender | Where can a car reply by light around the corner? |
-| [Optical replies](optical_replies/README.md) | A timed optical reply and a test of nearby panel placements | Can A reply after the panel switches, and can a small placement change let B send to C? |
+| [Optical replies](optical_replies/README.md) | Direction checks, a timed optical reply, and nearby panel placements | Can A reply after the panel switches, and can a small placement change let B send to C? |
 | [Daylight turn](daylight_turn/README.md) | The same turn under different light, with a repeat on fresh drives | When can the learned correction improve on-time delivery and lower modeled cost together? |
 | [Signed optical alerts](signed_optical_alerts/README.md) | Framed alerts and signed RF pilot feedback | Does ridge still help both cars verify an alert on time under the same exact allocator? |
 
@@ -24,9 +23,9 @@ The paper’s two results figures draw directly from the sizing, allocation, and
 
 **2. Check the headlamp beam.** As C moves, the panel sees a different part of its headlamp beam. Interpolating the measured beam shape gives a closer match at the angles we held back than either version of the analytical fit. This gives us a measured basis for how light falls off with angle in the moving studies. [Headlamp checks](headlamp_checks/README.md)
 
-**3. Follow the cars through the signalized corner.** We compare panel sizes and active and passive settings at the same positions. The larger active panel creates intervals where both paths meet their target as the cars go straight or B turns. Repeating the turn with a bus shows how B can lose its light path while A’s remains usable. The comparison identifies when the design can serve both cars and how much that depends on alignment, aperture and noise. [Signalized corner results](signalized_corner/README.md)
+**3. Follow the cars through the signalized corner.** We compare panel sizes and active and passive settings at the same positions. The larger active panel creates intervals where both paths meet their target as the cars go straight or B turns. Repeating the turn with a bus shows how B can lose its light path while A’s remains usable. The comparison identifies when the design can serve both cars and how much that depends on alignment, aperture and noise. [Signalized corner results](signalized_corner/README.md) · [Wider-panel comparison](signalized_corner/wider_panel/README.md)
 
-**Check the reply path.** We find matched poses in each road case where A and C can reach one another in separate turns. The same replay shows why B’s headlamp angle matters when we choose where to place the panel. [Optical direction results](optical_direction_check/README.md)
+**Check the reply path.** We find matched poses in each road case where A and C can reach one another in separate turns. The same replay shows why B’s headlamp angle matters when we choose where to place the panel. [Optical direction results](optical_replies/directions/README.md)
 
 ## Where does AI help?
 

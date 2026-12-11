@@ -11,7 +11,7 @@ from pathlib import Path
 import sys
 
 
-RELEASE = Path(__file__).resolve().parents[2]
+RELEASE = Path(__file__).resolve().parents[3]
 ARCHIVED_MOTION = Path("runs/direction_check_inputs/motion")
 CARS = {"A": "r", "B": "t", "C": "tx"}
 BUDGET = 4096

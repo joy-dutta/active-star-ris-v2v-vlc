@@ -13,8 +13,8 @@ C’s headlamps carry a message for A and B. The roadside panel gives each car a
 | Guide | What it explains |
 | --- | --- |
 | [Study results](../results/README.md) | When both light paths work and what the learned correction changes in each test. |
-| [Signed alert experiment](../experiments/signed_optical_alerts/README.md) | How C sends the alert by light and how A and B report back to the controller by radio. |
-| [Optical direction check](../results/optical_direction_check/README.md) | Where a reply can use the panel when the cars send in separate turns. |
+| [Signed alert experiment](../results/signed_optical_alerts/README.md) | How C sends the alert by light and how A and B report back to the controller by radio. |
+| [Optical direction check](../results/optical_replies/directions/README.md) | Where a reply can use the panel when the cars send in separate turns. |
 | [Paper results figures](../figures/paper_results/README.md) | The input tables and Python code for the two results figures. |
 | [Equation map](equations.md) | How we calculate the links, size each path and choose the two settings together. |
 | [Reproduction guide](reproduction.md) | The tools, drive splits and commands to repeat the tests shown here. |

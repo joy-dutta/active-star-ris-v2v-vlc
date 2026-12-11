@@ -1,7 +1,0 @@
-case,pair,matched_nlos_ticks,forward_full_ticks,reverse_full_ticks,both_feasible_ticks,both_feasible_drives
-bus,C-A,1591,700,1239,700,32
-bus,C-B,704,39,0,0,0
-straight,C-A,1591,826,1239,826,32
-straight,C-B,719,270,0,0,0
-turning,C-A,1591,826,1239,826,32
-turning,C-B,704,263,0,0,0

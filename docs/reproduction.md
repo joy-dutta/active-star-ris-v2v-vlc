@@ -48,30 +48,39 @@ Each stage writes to the corresponding subdirectory of the output path and compa
 
 ## Run the signed alert experiment
 
-The [signed alert replay](../experiments/signed_optical_alerts/README.md) adds optical framing, SignedData and modeled RF pilot feedback. It starts from the archived SUMO trajectories and uses the same optical model and optimizer. Use the Python 3.14 environment above, then install the additional packages:
+The [signed alert replay](../results/signed_optical_alerts/README.md) adds optical framing, SignedData and modeled RF pilot feedback. It starts from the archived SUMO trajectories and uses the same optical model and optimizer. Use the Python 3.14 environment above, then install the additional packages:
 
 ```sh
-python -m pip install -r experiments/signed_optical_alerts/requirements.txt
+python -m pip install -r results/signed_optical_alerts/requirements.txt
 python -m zipfile -e data/signalized_corner/replay_inputs.zip runs/signed_alert_inputs
 ```
 
 Download `1609.2-2022_downloads.zip` from the Additional Resources section of the [IEEE 1609.2-2022 page](https://standards.ieee.org/ieee/1609.2/10258/) and save it as `runs/1609.2-2022_downloads.zip`. The runner checks the archive SHA-256 (`8af5b5b6ddb2c8c868880c2f4c8731fc0f684ecae13fa131e3ba401cc45d7e8f`). The arguments `--traffic` and `--schema` accept alternate locations. Signing credentials are created for each run.
 
 ```sh
-python experiments/signed_optical_alerts/run_trial.py --wire-timing experiments/signed_optical_alerts/wire_timing.json --suite motion --output runs/signed_motion
-python experiments/signed_optical_alerts/run_trial.py --wire-timing experiments/signed_optical_alerts/wire_timing.json --suite daylight --output runs/signed_daylight
-python experiments/signed_optical_alerts/run_trial.py --wire-timing experiments/signed_optical_alerts/wire_timing.json --suite daylight --load loaded --fit-load reference --read-settings runs/signed_daylight --output runs/signed_loaded
-python experiments/signed_optical_alerts/run_trial.py --wire-timing experiments/signed_optical_alerts/wire_timing.json --suite daylight --direct-only --chip-scale-db=-1 --read-settings runs/signed_daylight --output runs/signed_lower_snr
-python experiments/signed_optical_alerts/verify_trial.py runs/signed_motion runs/signed_daylight runs/signed_loaded runs/signed_lower_snr
+python results/signed_optical_alerts/run_trial.py --wire-timing results/signed_optical_alerts/wire_timing.json --suite motion --output runs/signed_motion
+python results/signed_optical_alerts/run_trial.py --wire-timing results/signed_optical_alerts/wire_timing.json --suite daylight --output runs/signed_daylight
+python results/signed_optical_alerts/run_trial.py --wire-timing results/signed_optical_alerts/wire_timing.json --suite daylight --load loaded --fit-load reference --read-settings runs/signed_daylight --output runs/signed_loaded
+python results/signed_optical_alerts/run_trial.py --wire-timing results/signed_optical_alerts/wire_timing.json --suite daylight --direct-only --chip-scale-db=-1 --read-settings runs/signed_daylight --output runs/signed_lower_snr
+python results/signed_optical_alerts/verify_trial.py runs/signed_motion runs/signed_daylight runs/signed_loaded runs/signed_lower_snr
 ```
 
 Use a new output path per run. Compare `summary.csv` and `paired_intervals.csv` with the [saved results](../results/signed_optical_alerts/README.md). With the recorded timing file the simulator uses the same signing and verification allowances as the study. For a quick check of the bundled data and outcomes, run `python reproduce.py verify`. That check needs neither the additional libraries nor the IEEE archive.
 
 ## Run the optical direction check
 
-Use the [direction replay commands](../experiments/optical_direction_check/README.md) to replay the bundled traffic with each vehicle acting as sender. The [saved direction results](../results/optical_direction_check/README.md) give the counts for individual and paired paths.
+Use the [direction replay commands](../results/optical_replies/directions/README.md) to replay the bundled traffic with each vehicle acting as sender. The [saved direction results](../results/optical_replies/directions/README.md) give the counts for individual and paired paths.
 
 The [timed reply and placement guide](../results/optical_replies/README.md#check-or-rerun) shows how to replay and verify the follow-up checks on the same drives.
+
+## Compare the wider panel
+
+The [wider-panel comparison](../results/signalized_corner/wider_panel/README.md) replays the same 96 test drives with 4,096 and 8,192 tiles at the same mounting height.
+
+```sh
+python results/signalized_corner/wider_panel/compare_apertures.py --output runs/wider_panel
+python results/signalized_corner/wider_panel/verify_results.py runs/wider_panel
+```
 
 ## Regenerate the paper figures
 

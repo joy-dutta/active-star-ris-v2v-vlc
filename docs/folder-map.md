@@ -8,11 +8,8 @@ Each folder has a README that explains what it contains and where it fits. The s
 | [data/figure_replays](../data/figure_replays/README.md) | Widen figure replay junction | Checks the three snapshots in the technical figure. |
 | [data/signalized_corner](../data/signalized_corner/README.md) | Widen figure replay junction | Stores the original study network, seed groups and daylight settings. |
 | [docs](README.md) | Show training and control | Maps the workflow to the equations, experiments and outputs. |
-| [experiments](../experiments/README.md) | Add signed optical alerts | Documents communication, tested directions and replay code. |
-| [experiments/optical_direction_check](../experiments/optical_direction_check/README.md) | Add optical direction replay | Replays the junction with each car sending in turn. |
-| [results/signed_optical_alerts](../results/signed_optical_alerts/README.md) | Add signed optical alerts | Records the framed alerts and RF feedback comparisons. |
-| [results/optical_direction_check](../results/optical_direction_check/README.md) | Add optical direction replay | Records the feasible directions and matched poses. |
-| [results/optical_replies](../results/optical_replies/README.md) | Move optical reply study | Shows whether A can reply after the panel switches and whether moving the panel helps B reach C. |
+| [results/signed_optical_alerts](../results/signed_optical_alerts/README.md) | Add signed optical alerts | Contains the signed-alert code, setup, and saved comparisons. |
+| [results/optical_replies](../results/optical_replies/README.md) | Move optical reply study | Contains the direction, timed-reply, and panel placement checks. |
 | [figures](../figures/README.md) | Show training and control | Shows the junction, light paths and panel configuration workflow. |
 | [figures/paper_results](../figures/paper_results/README.md) | Add reproducible paper figures | Connects the sizing and moving optical figures to their source tables. |
 | [results](../results/README.md) | Guide readers to results | Connects the studies to the paper’s questions and evidence. |

@@ -1,0 +1,4 @@
+case,drives,nlos_frames,common_supported_frames,drives_with_window_4096,passing_frames_4096,passing_common_frames_4096,outside_source_grid_frames_4096,mean_longest_s_4096,median_longest_s_4096,median_longest_s_among_passing_4096,max_longest_s_4096,drives_with_window_8192,passing_frames_8192,passing_common_frames_8192,outside_source_grid_frames_8192,mean_longest_s_8192,median_longest_s_8192,median_longest_s_among_passing_8192,max_longest_s_8192,drives_longer,drives_shorter,median_paired_longest_gain_s,new_passes_already_supported,new_passes_newly_supported,new_passes_old_outside_grid,old_passes_lost
+straight,32,719,274,32,239,239,0,0.646875,0.6,0.6,0.8,32,261,261,0,0.715625,0.7,0.7,0.9,18,0,0.1,22,0,0,0
+turning,32,704,266,32,234,234,0,0.63125,0.6,0.6,0.9,32,257,257,0,0.703125,0.7,0.7,0.9,20,0,0.1,23,0,0,0
+bus,32,704,43,10,24,24,0,0.04375,0.0,0.1,0.4,11,34,34,0,0.071875,0.0,0.2,0.5,7,0,0.0,10,0,0,0
