@@ -12,6 +12,7 @@ Each folder has a README that explains what it contains and where it fits. The s
 | [experiments/optical_direction_check](../experiments/optical_direction_check/README.md) | Add optical direction replay | Replays the junction with each car sending in turn. |
 | [results/signed_optical_alerts](../results/signed_optical_alerts/README.md) | Add signed optical alerts | Records the framed alerts and RF feedback comparisons. |
 | [results/optical_direction_check](../results/optical_direction_check/README.md) | Add optical direction replay | Records the feasible directions and matched poses. |
+| [results/optical_replies](../results/optical_replies/README.md) | Move optical reply study | Shows whether A can reply after the panel switches and whether moving the panel helps B reach C. |
 | [figures](../figures/README.md) | Show training and control | Shows the junction, light paths and panel configuration workflow. |
 | [figures/paper_results](../figures/paper_results/README.md) | Add reproducible paper figures | Connects the sizing and moving optical figures to their source tables. |
 | [results](../results/README.md) | Guide readers to results | Connects the studies to the paper’s questions and evidence. |
