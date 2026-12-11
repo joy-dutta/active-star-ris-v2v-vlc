@@ -71,6 +71,8 @@ Use a new output path per run. Compare `summary.csv` and `paired_intervals.csv` 
 
 Use the [direction replay commands](../experiments/optical_direction_check/README.md) to replay the bundled traffic with each vehicle acting as sender. The [saved direction results](../results/optical_direction_check/README.md) give the counts for individual and paired paths.
 
+The [timed reply and placement guide](../results/optical_replies/README.md#check-or-rerun) shows how to replay and verify the follow-up checks on the same drives.
+
 ## Regenerate the paper figures
 
 The [plot guide](../figures/paper_results/README.md) shows how to generate the vector PDFs and 600 dpi PNGs directly from the archived result tables. This step uses Python and Matplotlib and can run without replaying the traffic.

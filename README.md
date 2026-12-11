@@ -53,6 +53,8 @@ We also replay the alerts with selected IEEE optical framing and message signing
 
 We also check where a car could reply by light. We replay the same poses with each car taking a turn as the sender and configure the panel for that direction. [Optical direction check](results/optical_direction_check/README.md)
 
+We then check whether A has enough time to reply by light after the panel switches settings. We also shift and rotate the panel to see whether B’s headlights can reach it when B becomes the sender. [Optical replies and panel placement](results/optical_replies/README.md)
+
 ## Read the results
 
 Start with the sizing and headlamp checks, then follow both optical paths through the junction. The signed-alert results show what ridge adds when the exact optimizer stays the same. The earlier motion and daylight packet studies show how expected delivery changes across the road scenes and lighting conditions. [Follow the results](results/README.md) · [Read the paper’s signed-alert comparison](results/signed_optical_alerts/README.md#main-comparison)
